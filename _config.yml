@@ -1,0 +1,8 @@
+title: Jinhao Notes
+description: 记录 AI 模型、coding agent 和工具使用的个人笔记
+lang: zh-CN
+timezone: Asia/Taipei
+markdown: kramdown
+permalink: /posts/:year/:month/:day/:title/
+exclude:
+  - README.md
