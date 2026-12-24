@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jinhao-dot.github.io/sitemap.xml
