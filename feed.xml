@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>JH</title><link>https://jinhao-dot.github.io/</link>
 <description>Writing on AI agents and the decisions we share with them.</description><language>en</language>
+<item><title>If AI Models Stood Still, What Would Change in 2027?</title>
+<link>https://jinhao-dot.github.io/writing/if-ai-models-stood-still/</link>
+<guid>https://jinhao-dot.github.io/writing/if-ai-models-stood-still/</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<description>This year I found myself saying go ahead less often, and thinking more about when I would want an agent to wait.</description></item>
 <item><title>What Did the Zero Measure?</title>
 <link>https://jinhao-dot.github.io/writing/what-did-the-zero-measure/</link>
 <guid>https://jinhao-dot.github.io/writing/what-did-the-zero-measure/</guid>
